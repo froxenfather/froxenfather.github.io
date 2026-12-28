@@ -101,6 +101,11 @@ p { margin: 0 0 var(--s3); }
 .log-entry h3 { font-size: 1rem; color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 4px; }
 .log-entry p { margin: 0 0 var(--s2); }
 
+/* ---------- about ---------- */
+.about-row { display: grid; grid-template-columns: 1fr 320px; gap: var(--s5); align-items: start; margin-bottom: var(--s6); }
+.about-row:last-child { margin-bottom: 0; }
+.about-row img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; clip-path: var(--facet); }
+
 /* ---------- experiences ---------- */
 .exp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s3); list-style: none; margin: 0; padding: 0; }
 .exp-card { display: block; padding: 1px; background: var(--line); clip-path: var(--facet); text-decoration: none; color: inherit; transition: background 0.2s; }
@@ -126,6 +131,7 @@ p { margin: 0 0 var(--s3); }
   .hero { padding: var(--s6) 0 var(--s5); }
   .hero .wrap { grid-template-columns: 1fr; }
   .portrait { max-width: 220px; order: -1; }
+  .about-row { grid-template-columns: 1fr; }
   .skill-lists, .links-grid, .exp-grid { grid-template-columns: 1fr; }
   .case dl, .log-entry { grid-template-columns: 1fr; }
   .case dl { gap: 0; }
