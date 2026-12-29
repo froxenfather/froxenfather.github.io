@@ -28,7 +28,7 @@ Owner is a Computer Science master's student at Colorado School of Mines. Most c
 
 ## Capabilities and Constraints
 
-- Pages live at clean folder URLs (`projects/`, `experiences/`, `lifelog/`, `resume/`, `links/`); `about.html` stays at root. `index.html` and `style.css` stay at root. Experiences posts are individual static HTML files inside `experiences/` (no JS, no build step) so the owner can add one by duplicating `experiences/TEMPLATE-post.html` — see the instructions comment in `experiences/index.html`.
+- Pages live at clean folder URLs (`projects/`, `experiences/`, `lifelog/`, `resume/`, `links/`); `about.html` stays at root. `index.html` and `style.css` stay at root. Experiences posts are individual static HTML files inside `experiences/` (no JS, no build step) so the owner can add one by duplicating `experiences/TEMPLATE-post.html`, see the instructions comment in `experiences/index.html`.
 - Protected: `DECISIONS.md` and `verification/`.
 - Ask before adding JS, dependencies, new file types (photo, resume PDF, image logos), or external fonts.
 - Undecided: Spotify link, real brand logos, LinkedIn/photo/resume assets.
